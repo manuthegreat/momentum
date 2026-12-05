@@ -9,26 +9,26 @@
   },
   "System2": {
     "Start Equity": 500000.0,
-    "End Equity": 531324.13620403,
-    "Total Return (TWR)": 0.06264827240806081,
-    "CAGR (TWR)": 0.012233722465955,
+    "End Equity": 530568.9558544762,
+    "Total Return (TWR)": 0.06113791170895344,
+    "CAGR (TWR)": 0.011945659795259855,
     "Max Drawdown (raw EQ)": -0.14098064783486075,
-    "Sharpe (daily, TWR)": 0.22222504200271612
+    "Sharpe (daily, TWR)": 0.21748711092548353
   },
   "System3": {
     "Start Equity": 100000.0,
-    "End Equity": 1364996.3226339908,
-    "Total Return (TWR)": 12.64996322633994,
-    "CAGR (TWR)": 0.6871386027031883,
+    "End Equity": 1376219.072152902,
+    "Total Return (TWR)": 12.762190721529052,
+    "CAGR (TWR)": 0.6899053097453138,
     "Max Drawdown (raw EQ)": -0.42374739988197097,
-    "Sharpe (daily, TWR)": 1.3903026877740932
+    "Sharpe (daily, TWR)": 1.3939683619741143
   },
   "Combined": {
     "Start Equity": 850000.0,
-    "End Equity": 2211745.921935615,
-    "Total Return (TWR)": 1.6020540258066012,
-    "CAGR (TWR)": 0.21090145479452205,
+    "End Equity": 2222213.4911049725,
+    "Total Return (TWR)": 1.6143688130646687,
+    "CAGR (TWR)": 0.21204608958769122,
     "Max Drawdown (raw EQ)": -0.29011529209258724,
-    "Sharpe (daily, TWR)": 1.0286861613790237
+    "Sharpe (daily, TWR)": 1.033201191996398
   }
 }
